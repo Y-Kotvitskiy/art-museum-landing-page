@@ -119,6 +119,8 @@
     border-right: 50px solid #1a5a4c;
     color: #0f0e08;
 
+    @include hover(transform, scale(1.03));
+
     &:active {
       color: inherit;
     }
@@ -139,18 +141,18 @@
 
     &::after {
       box-sizing: border-box;
-      content: '';
+      content: "";
       top: 0;
       right: -50px;
       height: 50px;
       width: 50px;
       position: absolute;
-      background: url('../images/icons/arrow.svg') no-repeat center;
+      background: url("../images/icons/arrow.svg") no-repeat center;
       background-size: 7.14px 12px;
     }
   }
 
-  &__botton-text {
+  &__button-text {
     position: absolute;
     z-index: 10;
     display: flex;
@@ -165,8 +167,6 @@
     line-height: 100%;
     width: calc(100% + 50px);
     height: 100%;
-
-    @include hover(transform, scale(1.03));
   }
 
   .header__actions {

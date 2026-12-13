@@ -29,7 +29,7 @@
           <div class="header__bottom">
             <h1 class="header__title-image">ХУДОЖНІЙ МУЗЕЙ</h1>
             <a href="#actions" class="header__button">
-              <span class="header__botton-text">квитки</span>
+              <span class="header__button-text">квитки</span>
             </a>
             <div class="header__actions">
               <span class="header__actions-line"></span>
@@ -123,7 +123,12 @@
                 <div class="exhibition__picture">
                   <img
                     class="exhibition__image"
-                    src="./images/gradobank.png"
+                    src="./images/srcset/gradobank.webp"
+                    srcset="
+                      ./images/srcset/gradobank-360w.webp 360w,
+                      ./images/srcset/gradobank.webp      670w
+                    "
+                    sizes="(max-width: 1279px) 100vw, 670px"
                     alt="Колекція Градобанку"
                   />
                 </div>
@@ -144,7 +149,12 @@
                 <div class="exhibition__picture">
                   <img
                     class="exhibition__image"
-                    src="./images/Yablonska.png"
+                    src="./images/srcset/Yablonska.webp"
+                    srcset="
+                      ./images/srcset/Yablonska-360w.webp 360w,
+                      ./images/srcset/Yablonska.webp      670w
+                    "
+                    sizes="(max-width: 1279px) 100vw, 670px"
                     alt="Картина художниці Тетяни Яблонської"
                   />
                 </div>
@@ -166,7 +176,12 @@
                 <div class="lecture__picture">
                   <img
                     class="lecture__image"
-                    src="./images/classicism.png"
+                    src="./images/srcset/classicism.webp"
+                    srcset="
+                      ./images/srcset/classicism-360w.webp  360w,
+                      ./images/srcset/classicism.webp      1280w
+                    "
+                    sizes="(max-width: 1279px) 100vw, 1280px"
                     alt="Колекція Градобанку"
                   />
                 </div>
